@@ -35,6 +35,12 @@ describe('placeFromGps', () => {
     // Jacksonville
     expect(placeFromGps([-81.6557, 30.3322]).region).toBe('unknown');
   });
+  it('takes the region from a known place close by', () => {
+    // Ocala: no region centre near it, but a listed place is.
+    const r = placeFromGps([-81.76, 29.19]);
+    expect(r.region).toBe('Mount Kalaga');
+    expect(r.nearest!.id).toBe('ocala-forest');
+  });
   it('refuses positions outside Florida', () => {
     expect(inLeonida([-74.006, 40.7128])).toBe(false);
     expect(() => placeFromGps([-74.006, 40.7128])).toThrow(WhereError);

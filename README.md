@@ -5,7 +5,7 @@ An interactive map that lays GTA VI's Leonida (and its Vice City) over the real 
 ## Features
 
 - **Three views.** *Overlay* draws Leonida on the real map, with an opacity slider and two alignments: **Matched**, which bends the drawing so every pair lands on its real spot, and **True scale**, which fits Leonida onto Florida as a whole and draws lines showing how far the game moves each place. *Swipe* lets you drag a divider between Leonida and real Florida. *Split* shows the game layout and the real map side by side, with linked navigation.
-- **35 location pairs**, including 6 regions, each rated High, Medium or Low confidence and linked to its sources.
+- **52 location pairs**, including 6 regions, each rated High, Medium or Low confidence and linked to its sources.
 - **Toggles and filters:** layers, category, region and confidence filters, and fuzzy search (press `/`).
 - **Detail cards** with a real-world photo from Wikipedia, sources, a link that opens the spot in Google Maps, and a copy-link button.
 - **A 12-stop guided tour** from Ocean Drive to the Seven Mile Bridge (the arrow keys step through it).

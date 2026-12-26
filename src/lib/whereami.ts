@@ -50,8 +50,8 @@ export function placeFromGps(real: LngLat, accuracyM = 30): Located {
     );
   const spot = nearest(SPOTS, real);
   const region = nearest(REGION_CENTRES, real);
-  // Far from every region centre, naming a region would be a stretch.
-  const regionName = region.km <= 120 ? region.pair.region : 'unknown';
+  // Far from every region centre and every known place, naming a region would be a stretch.
+  const regionName = spot.km <= 40 ? spot.pair.region : region.km <= 120 ? region.pair.region : 'unknown';
   const [x, y] = realToGame(real);
   const place =
     spot.km < 0.15
